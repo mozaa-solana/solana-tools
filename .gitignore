@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+
+# Input files can contain wallet or domain lists — never commit their contents.
+data/*
+!data/.gitkeep

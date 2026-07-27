@@ -1,0 +1,24 @@
+{
+  "name": "solana-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small standalone Solana utility scripts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mozaa-solana/solana-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mozaa-solana/solana-tools/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "resolve-domains": "node tools/resolve-domains.cjs"
+  },
+  "dependencies": {
+    "@onsol/tldparser": "1.2.1",
+    "@solana/web3.js": "^1.98.4"
+  }
+}
